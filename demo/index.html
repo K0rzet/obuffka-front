@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+  <title>Obuffka: демо диалога</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#f3f5fa;color:#192437;font:16px/1.5 system-ui,sans-serif}
+    main{max-width:760px;margin:6vh auto;padding:24px}h1{line-height:1.2}
+    article{border:1px solid #ccd5e4;border-radius:12px;padding:1.2rem;background:white;margin:1rem 0}
+    label{display:block;font-weight:600;margin:.5rem 0}textarea{display:block;width:100%;margin:.5rem 0;border-radius:8px;padding:.65rem;font:inherit;border:1px solid #8493a8}button{background:#154fbc;border:1px solid #154fbc;border-radius:8px;color:white;font:inherit;padding:.45rem .75rem;margin:.25rem;cursor:pointer}button:disabled,textarea:disabled{opacity:.55;cursor:not-allowed}small{color:#40516d}article ul{padding-left:1.5rem}article li{margin:.5rem 0}
+  </style>
+</head>
+<body><main>
+  <small>ПЕСОЧНИЦА · ВЫМЫШЛЕННЫЕ ДАННЫЕ</small>
+  <h1>Obuffka · консультация по товару</h1>
+  <p>Каталог: серые кеды, модель «Город», размер 39. Покупатель оставил вопрос по наличию.</p>
+  <article>
+    <h2 id="heading">Диалог</h2>
+    <p id="state" role="status"></p>
+    <ul id="messages" aria-label="Сообщения"></ul>
+    <section id="operator" aria-label="Действия оператора">
+      <button id="assign">Назначить на себя</button>
+      <form id="reply"><label for="message">Ответ покупателю</label><textarea id="message" rows="3" maxlength="300"></textarea>
+        <button id="send" type="submit">Отправить</button>
+      </form>
+      <button id="close">Закрыть диалог</button>
+    </section>
+  </article>
+  <button id="switch">Посмотреть как покупатель</button>
+  <button id="reset">Начать заново</button>
+  <p><small>Без входа, Telegram и запросов к магазину. Демо хранит только эту вымышленную переписку в браузере.</small></p>
+  <noscript>Для показа нужны включённые скрипты.</noscript>
+</main><script type="module" src="./ui.mjs"></script></body></html>
