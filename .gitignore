@@ -128,3 +128,9 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Runtime settings are passed through the environment
+.env.*
+*.env
+*.env.*
+env.example
